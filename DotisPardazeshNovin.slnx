@@ -1,0 +1,20 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Api/">
+    <Project Path="DotisPardazeshNovin.Api/DotisPardazeshNovin.Api.csproj" />
+  </Folder>
+  <Folder Name="/src/Application/">
+    <Project Path="DotisPardazeshNovin.Application/DotisPardazeshNovin.Application.csproj" />
+  </Folder>
+  <Folder Name="/src/Contracts/" />
+  <Folder Name="/src/Domain/">
+    <Project Path="DotisPardazeshNovin.Domain/DotisPardazeshNovin.Domain.csproj" />
+  </Folder>
+  <Folder Name="/src/Infrastructure/">
+    <Project Path="DotisPardazeshNovin.Infrastructure/DotisPardazeshNovin.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Shared/">
+    <Project Path="DotisPardazeshNovin.Shared/DotisPardazeshNovin.Shared.csproj" Id="a3d39497-5e9f-4197-9598-8f516e09e18e" />
+  </Folder>
+  <Folder Name="/test/" />
+</Solution>
