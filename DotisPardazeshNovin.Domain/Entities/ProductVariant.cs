@@ -23,4 +23,5 @@ public class ProductVariant : BaseEntity
     public double Weight { get; set; }
 
     public bool IsDefault { get; set; }
+    public Inventory Inventory { get; set; }
 }
