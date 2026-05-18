@@ -1,18 +1,18 @@
 ﻿using DotisPardazeshNovin.Domain.Common;
-using System;
-using System.Collections.Generic;
-using System.Text;
 
-namespace DotisPardazeshNovin.Domain.Entities
+namespace DotisPardazeshNovin.Domain.Entities;
+
+public class ProductImage : BaseEntity
 {
-    public class ProductImage : BaseEntity
-    {
-        public string ImageUrl { get; set; }
+    public Guid ProductId { get; set; }
 
-        public bool IsMain { get; set; }
+    public Product Product { get; set; }
 
-        public Guid ProductId { get; set; }
+    public string ImageUrl { get; set; }
 
-        public Product Product { get; set; }
-    }
+    public string Alt { get; set; }
+
+    public bool IsMain { get; set; }
+
+    public int DisplayOrder { get; set; }
 }

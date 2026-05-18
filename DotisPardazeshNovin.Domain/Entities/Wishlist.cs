@@ -1,10 +1,12 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿using DotisPardazeshNovin.Domain.Common;
 
-namespace DotisPardazeshNovin.Domain.Entities
+namespace DotisPardazeshNovin.Domain.Entities;
+
+public class Wishlist : BaseEntity
 {
-    internal class Wishlist
-    {
-    }
+    public string UserId { get; set; }
+
+    public Guid ProductId { get; set; }
+
+    public Product Product { get; set; }
 }

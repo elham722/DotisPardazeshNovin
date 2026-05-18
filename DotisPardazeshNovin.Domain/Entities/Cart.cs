@@ -1,10 +1,10 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿using DotisPardazeshNovin.Domain.Common;
 
-namespace DotisPardazeshNovin.Domain.Entities
+namespace DotisPardazeshNovin.Domain.Entities;
+
+public class Cart : BaseEntity
 {
-    internal class Cart
-    {
-    }
+    public string UserId { get; set; }
+
+    public ICollection<CartItem> Items { get; set; }
 }

@@ -1,10 +1,14 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿using DotisPardazeshNovin.Domain.Common;
 
-namespace DotisPardazeshNovin.Domain.Entities
+namespace DotisPardazeshNovin.Domain.Entities;
+
+public class Inventory : BaseEntity
 {
-    internal class Inventory
-    {
-    }
+    public Guid ProductVariantId { get; set; }
+
+    public ProductVariant ProductVariant { get; set; }
+
+    public int Quantity { get; set; }
+
+    public int ReservedQuantity { get; set; }
 }

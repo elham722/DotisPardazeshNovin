@@ -1,18 +1,18 @@
 ﻿using DotisPardazeshNovin.Domain.Common;
-using System;
-using System.Collections.Generic;
-using System.Text;
 
-namespace DotisPardazeshNovin.Domain.Entities
+namespace DotisPardazeshNovin.Domain.Entities;
+
+public class OrderItem : BaseEntity
 {
-    public class OrderItem : BaseEntity
-    {
-        public Guid ProductId { get; set; }
+    public Guid OrderId { get; set; }
 
-        public Product Product { get; set; }
+    public Order Order { get; set; }
 
-        public int Count { get; set; }
+    public Guid ProductVariantId { get; set; }
 
-        public decimal Price { get; set; }
-    }
+    public ProductVariant ProductVariant { get; set; }
+
+    public int Quantity { get; set; }
+
+    public decimal Price { get; set; }
 }
